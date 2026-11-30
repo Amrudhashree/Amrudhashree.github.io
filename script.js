@@ -167,7 +167,15 @@
       desc: 'Framed portrait illustration of a freckled woman with dark wavy hair, red lips, and soft brushed grey borders.'
     },
 
-    // Crochet (11 items)
+    // Crochet (12 items)
+    {
+      file: 'pink-smiley-crochet-keychain.jpg',
+      category: 'crochet',
+      title: 'Pink Smiley Crochet Keychain',
+      medium: 'Crochet Keychain & Bag Charm',
+      featured: true,
+      desc: 'Bright pink hand-crocheted smiley face keychain with stitched black features, a matching yarn tassel, and a gold clasp clipped onto a cream canvas tote bag.'
+    },
     {
       file: 'prism-stripe-tunic-dress.jpg',
       category: 'crochet',
