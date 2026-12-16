@@ -167,7 +167,15 @@
       desc: 'Framed portrait illustration of a freckled woman with dark wavy hair, red lips, and soft brushed grey borders.'
     },
 
-    // Crochet (12 items)
+    // Crochet (13 items)
+    {
+      file: 'pink-bow-crochet-keychain.jpg',
+      category: 'crochet',
+      title: 'Pink Crochet Bow Keychain',
+      medium: 'Crochet Keychain & Bag Charm',
+      featured: true,
+      desc: 'Vibrant pink hand-crocheted bow keychain finished with a gold clasp and keyring, clipped onto a cream woven handbag.'
+    },
     {
       file: 'pink-smiley-crochet-keychain.jpg',
       category: 'crochet',
